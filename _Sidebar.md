@@ -10,7 +10,7 @@
 
 <h3>👨‍💻 컨벤션</h3>
   <ul type="square">
-    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Convention" target="_blank">Convention</a></li>
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Convention" target="_blank">Convention</a></li>
   </ul>
 
 <h3>📅 데일리 스크럼</h3>
