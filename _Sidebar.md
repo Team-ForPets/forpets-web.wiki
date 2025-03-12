@@ -18,12 +18,4 @@
     <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/day1">Day 1</a></li>
     <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-2">Day 2</a></li>
     <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-3">Day 3</a></li>
-    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-4">Day 4</a></li>
-    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-5">Day 5</a></li>
-    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-6">Day 6</a></li>
-    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-7">Day 7</a></li>
-    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-8">Day 8</a></li>
-    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-9">Day 9</a></li>
-    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-10">Day 10</a></li>
-    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-11">Day 11</a></li>
   </ul>
