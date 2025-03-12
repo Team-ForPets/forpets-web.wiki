@@ -16,6 +16,6 @@
 <h3>📅 데일리 스크럼</h3>
   <ul type="square">
     <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%901">Day 1</a></li>
-    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day-2">Day 2</a></li>
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%902">Day 2</a></li>
     <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day-3">Day 3</a></li>
   </ul>
