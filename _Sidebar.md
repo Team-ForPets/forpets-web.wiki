@@ -8,8 +8,8 @@
 
 <h3>📢 그라운드 룰</h3>
   <ul type="square">
-    <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/그라운드-룰#규칙" target="_blank">규칙</a></li>
     <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/%ED%8C%80-%EB%82%B4%EA%B7%9C/그라운드-룰#규칙" target="_blank">팀 내규</a></li>
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98-%EB%AA%A8%EC%9D%8C/그라운드-룰#규칙" target="_blank">컨벤션 모음</a></li>
   </ul>
 
 <h3>👨‍💻 컨벤션들</h3>
