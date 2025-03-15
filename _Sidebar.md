@@ -13,17 +13,20 @@
 
 <h3>👨‍💻 컨벤션들</h3>
   <ul type="square">
-    <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98%EB%93%A4#git-convention" target="_blank">Git Convention</a></li>
-    <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98%EB%93%A4#android-convention" target="_blank">Android Convention</a></li>
+    <li><a href="" target="_blank">Git Convention</a></li>
+    <li><a href="" target="_blank">Android Convention</a></li>
   </ul>
 
 <h3>📅 데일리 스크럼</h3>
   <ul type="square">
-    <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/Week1">Week1</a></li>
-    <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/Week2">Week2</a></li>
-    <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/Week3">Week3</a></li>
-    <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/Week4">Week4</a></li>
-    <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/Week5">Week5</a></li>
-    <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/Week6">Week6</a></li>
-    <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/Week7">Week7</a></li>
+    <li><a href="">Week1</a></li>
+      <ul type="circle">
+       <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%901">Week1</a></li>
+      </ul>
+    <li><a href="">Week2</a></li>
+    <li><a href="">Week3</a></li>
+    <li><a href="">Week4</a></li>
+    <li><a href="">Week5</a></li>
+    <li><a href="">Week6</a></li>
+    <li><a href="">Week7</a></li>
   </ul>
