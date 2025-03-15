@@ -33,10 +33,10 @@
 <details open>
 <summary>WEEK2</summary>
   <ul type="circle">
-    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%901">day-7</a></li>
-    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%902">day-8</a></li>
-    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%903">day-9</a></li>
-    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%904">day-10</a></li>
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%907">day-7</a></li>
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%908">day-8</a></li>
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%909">day-9</a></li>
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%910">day-10</a></li>
     <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%905">day-11</a></li>
     <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%906">day-12</a></li>
   </ul>
