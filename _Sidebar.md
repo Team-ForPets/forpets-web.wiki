@@ -21,7 +21,7 @@
   <ul type="square">
     <li><a href="">Week1</a></li>
       <ul type="circle">
-       <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%901">Week1</a></li>
+       <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%901">day-1</a></li>
       </ul>
     <li><a href="">Week2</a></li>
     <li><a href="">Week3</a></li>
