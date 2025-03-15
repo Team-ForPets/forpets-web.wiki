@@ -36,9 +36,9 @@
     <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%907">day-7</a></li>
     <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%908">day-8</a></li>
     <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%909">day-9</a></li>
-    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%910">day-10</a></li>
-    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%905">day-11</a></li>
-    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%906">day-12</a></li>
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%9010">day-10</a></li>
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%9011">day-11</a></li>
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%9012">day-12</a></li>
   </ul>
 </details>
 <details open>
