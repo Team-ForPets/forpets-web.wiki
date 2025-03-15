@@ -18,23 +18,17 @@
   </ul>
 
 <h3>📅 데일리 스크럼</h3>
-  <ul type="square">
-    <li><a href="">Week1</a></li>
-      <ul type="circle">
+<details open>
+<summary>WEEK1</summary>
+  <ul type="circle">
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%901">day-1</a></li>
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%901">day-2</a></li>
+  </ul>
+</details>
+<details open>
+<summary>WEEK2</summary>
+<ul type="circle">
        <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%901">day-1</a></li>
       </ul>
-    <li><a href="">Week2</a></li>
-    <li><a href="">Week3</a></li>
-    <li><a href="">Week4</a></li>
-    <li><a href="">Week5</a></li>
-    <li><a href="">Week6</a></li>
-    <li><a href="">Week7</a></li>
-<details open>
-<summary>메인 메뉴 (기본 확장)</summary>
-
-- 하위 항목 1
-- 하위 항목 2
-- 하위 항목 3
-
 </details>
-  </ul>
+  
