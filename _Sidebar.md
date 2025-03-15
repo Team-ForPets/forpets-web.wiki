@@ -29,4 +29,12 @@
     <li><a href="">Week5</a></li>
     <li><a href="">Week6</a></li>
     <li><a href="">Week7</a></li>
+<details open>
+<summary>메인 메뉴 (기본 확장)</summary>
+
+- 하위 항목 1
+- 하위 항목 2
+- 하위 항목 3
+
+</details>
   </ul>
