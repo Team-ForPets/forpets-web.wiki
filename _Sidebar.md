@@ -31,20 +31,35 @@
 </details>
 <details open>
 <summary>WEEK2</summary>
-<ul type="circle">
-       <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%901">day-1</a></li>
-      </ul>
+  <ul type="circle">
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%901">day-7</a></li>
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%902">day-8</a></li>
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%903">day-9</a></li>
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%904">day-10</a></li>
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%905">day-11</a></li>
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%906">day-12</a></li>
+  </ul>
 </details>
 <details open>
 <summary>WEEK3</summary>
-<ul type="circle">
-       <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%901">day-1</a></li>
-      </ul>
+  <ul type="circle">
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%901">day-13</a></li>
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%902">day-14</a></li>
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%903">day-15</a></li>
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%904">day-16</a></li>
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%905">day-17</a></li>
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%906">day-18</a></li>
+  </ul>
 </details>
 <details open>
 <summary>WEEK4</summary>
-<ul type="circle">
-       <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%901">day-1</a></li>
-      </ul>
+  <ul type="circle">
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%901">day-19</a></li>
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%902">day-20</a></li>
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%903">day-21</a></li>
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%904">day-22</a></li>
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%905">day-23</a></li>
+    <li><a href="https://github.com/Team-ForPets/forpets-web/wiki/Day%E2%80%906">day-24</a></li>
+  </ul>
 </details>
   
