@@ -16,11 +16,13 @@
 
 * 이동봉사 요청 등록 페이지
 ![image](https://github.com/user-attachments/assets/1f0707d0-0f94-4863-aef2-f952c2e004b0)
+
 *봉사자 등록 페이지
 ![image](https://github.com/user-attachments/assets/b9855105-230e-4d4d-9249-001abc2cfd8d)
 
 * 마이페이지
 ![image](https://github.com/user-attachments/assets/401247b7-30f5-4551-903e-00cac8b6b3ee)
+
 * 구조 동물 조회 페이지
 ![image](https://github.com/user-attachments/assets/c2d43879-664b-4cb8-99fe-e974dab59a52)
 
