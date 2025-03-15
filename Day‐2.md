@@ -3,6 +3,9 @@
 * 기획-화면설계-ERD-개발
  
 ***
+기초화면설계 구현
+<img width="926" alt="스크린샷 2025-03-11 오후 5 40 16" src="https://github.com/user-attachments/assets/4ad2ee46-39cf-4678-a339-30ab63f5582b" />
+
 화면설계는 figma로 구현
 
 # UI sketch
