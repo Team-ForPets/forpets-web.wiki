@@ -26,11 +26,12 @@
 ## 원호
 - 어제 한 일
 - API 명세서 작성
-  -마이페이지 api 명세서 작성
+
+  -마이페이지 api 명세서 
  
 <img width="682" alt="스크린샷 2025-03-17 오후 6 59 31" src="https://github.com/user-attachments/assets/3b650324-958a-4c82-8448-c0a3aaa783c8" />
 
- -구조동물 api 명세서 작성
+ -구조동물 api 명세서
 
 <img width="693" alt="스크린샷 2025-03-17 오후 6 59 40" src="https://github.com/user-attachments/assets/6c47054e-9c40-4ae7-8e7c-5592fe5bba76" />
 
