@@ -4,8 +4,8 @@
   ![KakaoTalk_Photo_2025-03-18-18-31-13 001](https://github.com/user-attachments/assets/9983e030-6a9e-4575-8b36-9e53a637e882)
   ![KakaoTalk_Photo_2025-03-18-18-31-13 002](https://github.com/user-attachments/assets/3fd12f5d-feca-4f47-afc5-04845f27cfef)
 
-<img src="https://github.com/user-attachments/assets/9983e030-6a9e-4575-8b36-9e53a637e882.png"  width="200" height="400"/>
-<img src="https://github.com/user-attachments/assets/3fd12f5d-feca-4f47-afc5-04845f27cfef.png"  width="200" height="400"/>
+<img src="https://github.com/user-attachments/assets/9983e030-6a9e-4575-8b36-9e53a637e882.jpeg"  width="200" height="400"/>
+<img src="https://github.com/user-attachments/assets/3fd12f5d-feca-4f47-afc5-04845f27cfef.jpeg"  width="200" height="400"/>
 
 
 
