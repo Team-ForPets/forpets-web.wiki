@@ -1,4 +1,10 @@
 # 회의록
+- 백엔드 회원 관련 패키지 구조 결정
+  - 논의 끝에 2번 구조로 최종 결정함
+![KakaoTalk_Photo_2025-03-18-18-31-13 001](https://github.com/user-attachments/assets/9983e030-6a9e-4575-8b36-9e53a637e882)
+![KakaoTalk_Photo_2025-03-18-18-31-13 002](https://github.com/user-attachments/assets/3fd12f5d-feca-4f47-afc5-04845f27cfef)
+
+
 
 # Daily Scrum
 
