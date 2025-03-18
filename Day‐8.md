@@ -4,10 +4,6 @@
   ![KakaoTalk_Photo_2025-03-18-18-31-13 001](https://github.com/user-attachments/assets/9983e030-6a9e-4575-8b36-9e53a637e882)
   ![KakaoTalk_Photo_2025-03-18-18-31-13 002](https://github.com/user-attachments/assets/3fd12f5d-feca-4f47-afc5-04845f27cfef)
 
-<img href="https://github.com/user-attachments/assets/9983e030-6a9e-4575-8b36-9e53a637e882.png"  width="400" height="200"/>
-<img href="https://github.com/user-attachments/assets/3fd12f5d-feca-4f47-afc5-04845f27cfef.png"  width="400" height="200"/>
-
-
 
 
 # Daily Scrum
