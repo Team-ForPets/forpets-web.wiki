@@ -43,7 +43,8 @@
   - 프론트엔드,백엔드 초기환경설정
   - Jira epic 봉사자 등록 및 서비스 생성
 
-![](스크린샷 2025-03-18 오후 4.55.59)
+<img width="1073" alt="스크린샷 2025-03-18 오후 4 55 59" src="https://github.com/user-attachments/assets/ba6fd6be-b3b7-4c37-abb0-a468586f624f" />
+
 
 issue 봉사자 더보기 구현 생성
 
