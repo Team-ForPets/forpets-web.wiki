@@ -33,10 +33,16 @@
 
 ## 원호
 - 어제 한 일
-프론트엔드 봉사자 등록글 구현
+  - 프론트엔드 봉사자 등록글 구현
 ![스크린샷 2025-03-19 오후 6 47 38](https://github.com/user-attachments/assets/49156a5d-daf9-4f3a-9fbb-d160858c76fe)
 
 ![스크린샷 2025-03-20 오전 9 08 05](https://github.com/user-attachments/assets/f840fd13-ba36-42c5-b323-76082c17cf49)
+
+  -- 봉사자 등록글 api path 변경
+     
+![스크린샷 2025-03-19 오후 5 31 43](https://github.com/user-attachments/assets/f9d30d87-fd69-46db-bcca-984134f9fc82)
+
+![스크린샷 2025-03-19 오후 5 32 00](https://github.com/user-attachments/assets/7044f7da-f456-490c-999b-2daa74cf061d)
 
 - 오늘 할 일
   - 백엔드 봉사자 등록글 구현
