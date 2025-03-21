@@ -48,7 +48,10 @@
 
 ## 원호
 - 어제 한 일
-
+ - 봉사자 등록 구현 백엔드 
+   - controller, service, repository, Dto 작성
+    
 - 오늘 할 일
+   - 봉사자 등록이 작동하는지 postman을 이용해 테스트
 
 - 이슈 및 공유할 사항
