@@ -19,10 +19,20 @@
 
 ## 상호
 - 어제 한 일
+  - [BE] ERD, API 문서 수정
+    - 회원 - 채팅방 테이블이 1:1로 매핑되어 있던 것을 1:N으로 수정
+    - 채팅방 생성 API Path를 `/api/chat-rooms` -> `/api/chat/rooms`로 수정
+  - [BE] Redis Pub/Sub 학습
+  - [BE] 웹소켓 handshake 구현 내용 push
+  - [BE] 채팅방 생성 API 구현
 
 - 오늘 할 일
+  - [BE] 채팅방 생성 API push
+  - [BE] 채팅방 조회, 수정, 삭제 API 완료
+  - 가능하면 [BE] STOMP를 활용한 채팅 기능 구현 
 
 - 이슈 및 공유할 사항
+
 
 ## 명훈
 - 어제 한 일
