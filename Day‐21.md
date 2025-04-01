@@ -33,7 +33,15 @@
 
 ## 원호
 - 어제 한 일
+   - [BE] 봉사자 등록글 개별 삭제 구현
+
+   - ServiceVolunteer를 VolunteerWork로 변경하고 관련된 method를 같이 변경함
+
 
 - 오늘 할 일
+
+   - 문서 작업
+   -  check website running
+
 
 - 이슈 및 공유할 사항
