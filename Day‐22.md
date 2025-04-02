@@ -33,7 +33,7 @@
 
 ## 원호
 - 어제 한 일
- - check website running
+  - check website running
 
 - 오늘 할 일
   - 문서 작업
